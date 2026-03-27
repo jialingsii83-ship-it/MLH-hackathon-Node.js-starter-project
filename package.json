@@ -4,7 +4,7 @@
   "description": "A hackathon starting point for new Nodejs applications",
   "scripts": {
     "start": "nodemon app/index.js",
-    "deploy": "NODE_ENV=production node app/index.js",
+    "deploy": "cross-env NODE_ENV=production node app/index.js",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix"
   },
@@ -19,6 +19,7 @@
     "morgan": "^1.9.1"
   },
   "devDependencies": {
+    "cross-env": "^10.1.0",
     "eslint": "^7.6.0",
     "eslint-config-airbnb-base": "^14.2.0",
     "eslint-plugin-import": "^2.22.0",
